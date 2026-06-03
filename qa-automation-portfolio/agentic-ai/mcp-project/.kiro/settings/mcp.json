@@ -1,0 +1,33 @@
+{
+  "mcpServers": {
+    "jira": {
+      "command": "npx",
+      "args": ["-y", "@anthropic/mcp-jira"],
+      "env": {
+        "JIRA_URL": "https://your-instance.atlassian.net",
+        "JIRA_EMAIL": "${JIRA_EMAIL}",
+        "JIRA_API_TOKEN": "${JIRA_API_TOKEN}",
+        "JIRA_PROJECTS_FILTER": "PROJ"
+      }
+    },
+    "confluence": {
+      "command": "npx",
+      "args": ["-y", "@anthropic/mcp-confluence"],
+      "env": {
+        "CONFLUENCE_URL": "https://your-instance.atlassian.net/wiki",
+        "CONFLUENCE_EMAIL": "${CONFLUENCE_EMAIL}",
+        "CONFLUENCE_API_TOKEN": "${CONFLUENCE_API_TOKEN}",
+        "CONFLUENCE_SPACES_FILTER": "QA,DOC"
+      }
+    },
+    "zephyr-scale": {
+      "command": "npx",
+      "args": ["-y", "@anthropic/mcp-zephyr-scale"],
+      "env": {
+        "ZEPHYR_BASE_URL": "https://api.zephyrscale.smartbear.com/v2",
+        "ZEPHYR_API_TOKEN": "${ZEPHYR_API_TOKEN}",
+        "ZEPHYR_PROJECT_KEY": "PROJ"
+      }
+    }
+  }
+}

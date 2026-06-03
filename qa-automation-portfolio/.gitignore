@@ -1,0 +1,28 @@
+# Java
+*.class
+*.jar
+*.war
+target/
+build/
+
+# IDE
+.idea/
+*.iml
+.vscode/
+.settings/
+.project
+.classpath
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Test output
+test-output/
+allure-results/
+
+# Dependencies
+node_modules/
+
+# Environment
+.env
